@@ -1,5 +1,7 @@
 # Useful reading
 
+https://reactnative.dev/docs/intro-react
+
 https://ui.dev/react-router-tutorial
 
 https://react-bootstrap.github.io/
