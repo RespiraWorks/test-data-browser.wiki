@@ -2,6 +2,10 @@
 
 https://reactnative.dev/docs/intro-react
 
+https://www.w3schools.com/react/react_components.asp
+
+https://reactjs.org/docs/react-component.html
+
 https://ui.dev/react-router-tutorial
 
 https://react-bootstrap.github.io/
